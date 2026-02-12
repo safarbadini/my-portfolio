@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Safar | Web Developer & Creative Designer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="loader">
+        <div class="spinner"></div>
+    </div>
+
+    <canvas id="particles-canvas"></canvas>
+
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">Safar<span>.</span></a>
+            <div class="menu-btn">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><button id="theme-toggle"><i class="fas fa-moon"></i></button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h3>Hello, I'm</h3>
+                <h1>Nasrullah</h1>
+                <h2 class="typing-text">I am a <span class="type-effect"></span></h2>
+                <p>Building high-end web experiences and creative designs with modern technologies. Let's turn your vision into reality.</p>
+                <div class="cta-group">
+                    <a href="#contact" class="btn btn-primary">Hire Me</a>
+                    <a href="#" class="btn btn-secondary">Download CV</a>
+                </div>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-github"></i></a>
+                    <a href="#"><i class="fab fa-behance"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            <div class="hero-img">
+                <div class="img-box">
+                    <img src="nasr.png" alt="Safar Profile">
+                </div>
+            </div>
+        </div>
+        <div class="scroll-down">
+            <a href="#about"><i class="fas fa-chevron-down"></i></a>
+        </div>
+    </section>
+
+    <section id="about" class="section reveal">
+        <div class="container">
+            <div class="section-title">
+                <h2>About Me</h2>
+                <p>Get to know me better</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Web Developer & <span class="accent">Creative Designer</span></h3>
+                    <p>I am a passionate developer with a knack for creating elegant solutions in the least amount of time. With a background in both coding and graphic design, I bridge the gap between technical functionality and visual aesthetics. I specialize in building responsive websites, managing WordPress CMS, and creating stunning graphics.</p>
+                    <div class="stats-grid">
+                        <div class="stat-box">
+                            <h3>2+</h3>
+                            <p>Years Experience</p>
+                        </div>
+                        <div class="stat-box">
+                            <h3>20+</h3>
+                            <p>Projects Done</p>
+                        </div>
+                        <div class="stat-box">
+                            <h3>100%</h3>
+                            <p>Satisfaction</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="section bg-alt reveal">
+        <div class="container">
+            <div class="section-title">
+                <h2>My Skills</h2>
+                <p>Technical and Creative Proficiency</p>
+            </div>
+            <div class="skills-container">
+                <div class="skill-category">
+                    <h3><i class="fas fa-code"></i> Development</h3>
+                    <div class="skill-bar">
+                        <div class="info">
+                            <p>HTML5 / CSS3</p>
+                            <span>95%</span>
+                        </div>
+                        <div class="bar"><span class="html"></span></div>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="info">
+                            <p>JavaScript (ES6+)</p>
+                            <span>80%</span>
+                        </div>
+                        <div class="bar"><span class="js"></span></div>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="info">
+                            <p>WordPress Dev</p>
+                            <span>90%</span>
+                        </div>
+                        <div class="bar"><span class="wp"></span></div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3><i class="fas fa-paint-brush"></i> Design & Tools</h3>
+                    <div class="skill-bar">
+                        <div class="info">
+                            <p>Adobe Photoshop</p>
+                            <span>85%</span>
+                        </div>
+                        <div class="bar"><span class="ps"></span></div>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="info">
+                            <p>Adobe Illustrator</p>
+                            <span>80%</span>
+                        </div>
+                        <div class="bar"><span class="ai"></span></div>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="info">
+                            <p>MS Office Suite</p>
+                            <span>95%</span>
+                        </div>
+                        <div class="bar"><span class="office"></span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="section reveal">
+        <div class="container">
+            <div class="section-title">
+                <h2>Services</h2>
+                <p>What I provide</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="icon"><i class="fas fa-laptop-code"></i></div>
+                    <h3>Web Development</h3>
+                    <p>Building fast, responsive, and secure websites from scratch using modern web technologies.</p>
+                </div>
+                <div class="service-card">
+                    <div class="icon"><i class="fab fa-wordpress"></i></div>
+                    <h3>WordPress</h3>
+                    <p>Custom theme development, plugin integration, and full CMS management.</p>
+                </div>
+                <div class="service-card">
+                    <div class="icon"><i class="fas fa-pen-nib"></i></div>
+                    <h3>Graphic Design</h3>
+                    <p>Logos, branding, social media posts, and vectors using Photoshop & CorelDRAW.</p>
+                </div>
+                <div class="service-card">
+                    <div class="icon"><i class="fas fa-file-excel"></i></div>
+                    <h3>Office Automation</h3>
+                    <p>Professional document formatting, Excel data management, and presentations.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section bg-alt reveal">
+        <div class="container">
+            <div class="section-title">
+                <h2>Portfolio</h2>
+                <p>Recent Works</p>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-img">
+                        <img src="proj1.png" alt="Project 1">
+                        <div class="overlay">
+                            <a href="#" class="p-btn"><i class="fas fa-eye"></i></a>
+                            <a href="#" class="p-btn"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>E-Commerce Store</h3>
+                        <p>A full-featured shopping platform.</p>
+                        <div class="tech-stack">
+                            <span>HTML</span><span>CSS</span><span>JS</span>
+                        </div>
+                    </div>
+                </div>
+                 <div class="project-card">
+                    <div class="project-img">
+                        <img src="shop.png" alt="Project 2">
+                        <div class="overlay">
+                            <a href="#" class="p-btn"><i class="fas fa-eye"></i></a>
+                            <a href="#" class="p-btn"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Personal Portfolio</h3>
+                        <p>Modern dark theme portfolio.</p>
+                        <div class="tech-stack">
+                            <span>HTML</span><span>CSS</span>
+                        </div>
+                    </div>
+                </div>
+                 <div class="project-card">
+                    <div class="project-img">
+                        <img src="https://via.placeholder.com/400x250/112240/64ffda?text=Agency+Site" alt="Project 3">
+                        <div class="overlay">
+                            <a href="#" class="p-btn"><i class="fas fa-eye"></i></a>
+                            <a href="#" class="p-btn"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Digital Agency</h3>
+                        <p>Corporate business website.</p>
+                        <div class="tech-stack">
+                            <span>WordPress</span><span>Elementor</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-img">
+                        <img src="https://via.placeholder.com/400x250/112240/64ffda?text=Dashboard" alt="Project 4">
+                        <div class="overlay">
+                            <a href="#" class="p-btn"><i class="fas fa-eye"></i></a>
+                            <a href="#" class="p-btn"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Admin Dashboard</h3>
+                        <p>Data visualization panel.</p>
+                        <div class="tech-stack">
+                            <span>JS</span><span>Chart.js</span>
+                        </div>
+                    </div>
+                </div>
+                 <div class="project-card">
+                    <div class="project-img">
+                        <img src="https://via.placeholder.com/400x250/112240/64ffda?text=Logo+Brand" alt="Project 5">
+                        <div class="overlay">
+                            <a href="#" class="p-btn"><i class="fas fa-eye"></i></a>
+                            <a href="#" class="p-btn"><i class="fab fa-behance"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Brand Identity</h3>
+                        <p>Logo and stationery design.</p>
+                        <div class="tech-stack">
+                            <span>Illustrator</span><span>PS</span>
+                        </div>
+                    </div>
+                </div>
+                 <div class="project-card">
+                    <div class="project-img">
+                        <img src="https://via.placeholder.com/400x250/112240/64ffda?text=Landing+Page" alt="Project 6">
+                        <div class="overlay">
+                            <a href="#" class="p-btn"><i class="fas fa-eye"></i></a>
+                            <a href="#" class="p-btn"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>App Landing Page</h3>
+                        <p>High conversion landing page.</p>
+                        <div class="tech-stack">
+                            <span>HTML</span><span>SASS</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" class="section reveal">
+        <div class="container">
+            <div class="section-title">
+                <h2>Testimonials</h2>
+                <p>What clients say</p>
+            </div>
+            <div class="testimonial-slider">
+                <div class="testimonial-card active">
+                    <div class="content">
+                        <i class="fas fa-quote-left"></i>
+                        <p>Safar delivered an exceptional website. The attention to detail and animations are top-notch. Highly recommended!</p>
+                    </div>
+                    <div class="client-info">
+                        <h4>John Doe</h4>
+                        <span>CEO, TechCorp</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="content">
+                        <i class="fas fa-quote-left"></i>
+                        <p>Great communication and skills. He managed to fix our WordPress issues in record time.</p>
+                    </div>
+                    <div class="client-info">
+                        <h4>Sarah Smith</h4>
+                        <span>Marketing Manager</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="content">
+                        <i class="fas fa-quote-left"></i>
+                        <p>The graphics designed for our campaign were exactly what we needed. Very creative professional.</p>
+                    </div>
+                    <div class="client-info">
+                        <h4>Ahmed Khan</h4>
+                        <span>Startup Founder</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section bg-alt reveal">
+        <div class="container">
+            <div class="section-title">
+                <h2>Contact Me</h2>
+                <p>Let's work together</p>
+            </div>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <div class="item">
+                        <i class="fas fa-phone-alt"></i>
+                        <div class="text">
+                            <h3>Phone</h3>
+                            <p>+92 300 1234567</p>
+                        </div>
+                    </div>
+                    <div class="item">
+                        <i class="fas fa-envelope"></i>
+                        <div class="text">
+                            <h3>Email</h3>
+                            <p>contact@safar.com</p>
+                        </div>
+                    </div>
+                    <div class="item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div class="text">
+                            <h3>Location</h3>
+                            <p>Lahore, Pakistan</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="input-box">
+                        <input type="text" id="name" required placeholder="Your Name">
+                    </div>
+                    <div class="input-box">
+                        <input type="email" id="email" required placeholder="Your Email">
+                    </div>
+                    <div class="input-box">
+                        <textarea id="message" required placeholder="Your Message"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                    <p id="form-message"></p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2023 Safar. All Rights Reserved.</p>
+                <a href="#home" class="back-to-top"><i class="fas fa-arrow-up"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
